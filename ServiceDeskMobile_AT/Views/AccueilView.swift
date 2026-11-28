@@ -4,14 +4,17 @@
 //
 //  Created by Arielle Talabert on 19.10.2026.
 //
+//  Tableau de bord de l'utilisateur connecté.
+
 
 import SwiftUI
 
 struct AccueilView: View {
 
     let viewModel: TicketsViewModel
+    let utilisateur: Utilisateur
 
-    // L'onglet appartient à RacineView : l'accueil peut le changer → @Binding
+    // L'onglet appartient à OngletsView : l'accueil peut le changer → @Binding
     @Binding var ongletSelectionne: Int
 
     @State private var afficherAjout = false
@@ -21,21 +24,19 @@ struct AccueilView: View {
     ]
 
     var body: some View {
-
         NavigationStack {
-
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
 
-                    // Total
+                    // Bonjour + total
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Total des tickets")
+                        Text("accueil.bonjour \(utilisateur.prenom)")
+                            .font(.title2)
+                            .bold()
+
+                        Text("accueil.mesDemandes \(viewModel.nombreTotal)")
                             .font(.headline)
                             .foregroundStyle(.secondary)
-
-                        Text("\(viewModel.nombreTotal)")
-                            .font(.largeTitle)
-                            .bold()
                     }
                     .padding()
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -43,7 +44,7 @@ struct AccueilView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 16))
 
                     // Par statut
-                    Text("Par statut")
+                    Text("accueil.parStatut")
                         .font(.title2)
                         .bold()
 
@@ -54,26 +55,26 @@ struct AccueilView: View {
                     }
 
                     // Accès rapide
-                    Text("Accès rapide")
+                    Text("accueil.accesRapide")
                         .font(.title2)
                         .bold()
 
                     ViewThatFits(in: .horizontal) {
                         HStack(spacing: 12) {
                             boutonNouvelleDemande
-                            boutonVoirTickets
+                            boutonVoirDemandes
                         }
                         VStack(spacing: 12) {
                             boutonNouvelleDemande
-                            boutonVoirTickets
+                            boutonVoirDemandes
                         }
                     }
                 }
                 .padding()
             }
-            .navigationTitle("Tableau de bord")
+            .navigationTitle("accueil.titre")
             .sheet(isPresented: $afficherAjout) {
-                FormulaireTicketView { ticket in
+                FormulaireTicketView(proprietaireId: viewModel.utilisateurId) { ticket in
                     viewModel.ajouter(ticket)
                 }
             }
@@ -82,38 +83,35 @@ struct AccueilView: View {
 
     private func carteStatut(_ statut: StatutTicket) -> some View {
         VStack(spacing: 8) {
-            Text("\(viewModel.nombre(pour: statut))")
+            Text(viewModel.nombre(pour: statut), format: .number)
                 .font(.largeTitle)
                 .bold()
 
-            Text(statut.libellePluriel)
+            Text(statut.titrePluriel)
                 .foregroundStyle(.secondary)
         }
         .padding()
         .frame(maxWidth: .infinity)
         .background(statut.couleur.opacity(0.20))
         .clipShape(RoundedRectangle(cornerRadius: 16))
-        
     }
 
     private var boutonNouvelleDemande: some View {
         Button {
             afficherAjout = true
         } label: {
-            Label("Nouvelle demande", systemImage: "plus.circle.fill")
+            Label("accueil.nouvelleDemande", systemImage: "plus.circle.fill")
                 .frame(maxWidth: .infinity)
-                
         }
         .buttonStyle(.borderedProminent)
         .tint(.teal)
-        
     }
 
-    private var boutonVoirTickets: some View {
+    private var boutonVoirDemandes: some View {
         Button {
-            ongletSelectionne = 1   // 1 = onglet Tickets
+            ongletSelectionne = 1   // 1 = onglet Demandes
         } label: {
-            Label("Voir les tickets", systemImage: "list.bullet")
+            Label("accueil.voirDemandes", systemImage: "list.bullet")
                 .frame(maxWidth: .infinity)
         }
         .buttonStyle(.bordered)
@@ -121,6 +119,23 @@ struct AccueilView: View {
     }
 }
 
-#Preview {
-    AccueilView(viewModel: TicketsViewModel(), ongletSelectionne: .constant(0))
+#Preview("Français") {
+    AccueilView(
+        viewModel: TicketsViewModel(utilisateurId: UUID()),
+        utilisateur: Utilisateur.exemple,
+        ongletSelectionne: .constant(0)
+    )
+    .environment(\.locale, Locale(identifier: "fr"))
 }
+
+#Preview("English") {
+    AccueilView(
+        viewModel: TicketsViewModel(utilisateurId: UUID()),
+        utilisateur: Utilisateur.exemple,
+        ongletSelectionne: .constant(0)
+    )
+    .environment(\.locale, Locale(identifier: "en"))
+}
+
+
+                    

@@ -1,27 +1,7 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%@ . Priorite: %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$@ . Priorite: %2$@"
-          }
-        }
-      }
-    },
-    "%lld" : {
-
-    },
-    "Accès rapide" : {
-
-    },
-    "Accueil" : {
-
-    },
     "accueil.accesRapide" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -38,7 +18,6 @@
       }
     },
     "accueil.bonjour %@" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -55,7 +34,6 @@
       }
     },
     "accueil.mesDemandes %lld" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -72,7 +50,6 @@
       }
     },
     "accueil.nouvelleDemande" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -89,7 +66,6 @@
       }
     },
     "accueil.parStatut" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -106,7 +82,6 @@
       }
     },
     "accueil.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -123,7 +98,6 @@
       }
     },
     "accueil.voirDemandes" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -139,11 +113,7 @@
         }
       }
     },
-    "Actions" : {
-
-    },
     "alerte.supprimer.message" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -160,7 +130,6 @@
       }
     },
     "alerte.supprimer.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -176,23 +145,7 @@
         }
       }
     },
-    "Annuler" : {
-
-    },
-    "Apparence" : {
-
-    },
-    "Aucun résultat" : {
-
-    },
-    "Aucun ticket" : {
-
-    },
-    "Aucun ticket ne correspond à la recherche ou au filtre." : {
-
-    },
     "bouton.annuler" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -209,7 +162,6 @@
       }
     },
     "bouton.enregistrer" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -226,7 +178,6 @@
       }
     },
     "bouton.modifier" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -243,7 +194,6 @@
       }
     },
     "bouton.ok" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -260,7 +210,6 @@
       }
     },
     "bouton.supprimer" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -277,7 +226,6 @@
       }
     },
     "carte.voirDetail" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -293,11 +241,7 @@
         }
       }
     },
-    "Catégorie" : {
-
-    },
     "categorie.autre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -314,7 +258,6 @@
       }
     },
     "categorie.compteUtilisateur" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -331,7 +274,6 @@
       }
     },
     "categorie.imprimante" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -348,7 +290,6 @@
       }
     },
     "categorie.logiciel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -365,7 +306,6 @@
       }
     },
     "categorie.materiel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -382,7 +322,6 @@
       }
     },
     "categorie.reseau" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -399,7 +338,6 @@
       }
     },
     "champ.batiment" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -416,7 +354,6 @@
       }
     },
     "champ.categorie" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -433,7 +370,6 @@
       }
     },
     "champ.confirmation" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -450,7 +386,6 @@
       }
     },
     "champ.courriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -467,7 +402,6 @@
       }
     },
     "champ.latitude" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -484,7 +418,6 @@
       }
     },
     "champ.local" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -501,7 +434,6 @@
       }
     },
     "champ.longitude" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -518,7 +450,6 @@
       }
     },
     "champ.motDePasse" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -535,7 +466,6 @@
       }
     },
     "champ.nom" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -552,7 +482,6 @@
       }
     },
     "champ.prenom" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -569,7 +498,6 @@
       }
     },
     "champ.priorite" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -586,7 +514,6 @@
       }
     },
     "champ.statut" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -603,7 +530,6 @@
       }
     },
     "champ.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -619,11 +545,7 @@
         }
       }
     },
-    "Classification" : {
-
-    },
     "connexion.bienvenue" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -640,7 +562,6 @@
       }
     },
     "connexion.bouton" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -657,7 +578,6 @@
       }
     },
     "connexion.creerCompte" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -674,7 +594,6 @@
       }
     },
     "connexion.sousTitre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -691,7 +610,6 @@
       }
     },
     "connexion.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -707,17 +625,7 @@
         }
       }
     },
-    "Créé le" : {
-
-    },
-    "Créez une demande avec le bouton +." : {
-
-    },
-    "Demande" : {
-
-    },
     "demandes.mode" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -733,11 +641,7 @@
         }
       }
     },
-    "Détail" : {
-
-    },
     "detail.aucuneDescription" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -754,7 +658,6 @@
       }
     },
     "detail.creeLe" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -771,7 +674,6 @@
       }
     },
     "detail.emplacement" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -788,7 +690,6 @@
       }
     },
     "detail.introuvable" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -805,7 +706,6 @@
       }
     },
     "detail.section.actions" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -822,7 +722,6 @@
       }
     },
     "detail.section.demande" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -839,7 +738,6 @@
       }
     },
     "detail.section.informations" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -856,7 +754,6 @@
       }
     },
     "detail.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -871,12 +768,6 @@
           }
         }
       }
-    },
-    "Données" : {
-
-    },
-    "Enregistrer" : {
-
     },
     "erreur.champsVides" : {
       "extractionState" : "manual",
@@ -947,7 +838,6 @@
       }
     },
     "erreur.localisationRequise" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -998,7 +888,6 @@
       }
     },
     "erreur.titreRequis" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1032,7 +921,6 @@
       }
     },
     "filtre.statut" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1049,7 +937,6 @@
       }
     },
     "filtre.tous" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1066,7 +953,6 @@
       }
     },
     "filtre.tri" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1082,11 +968,7 @@
         }
       }
     },
-    "Filtrer et trier" : {
-
-    },
     "formulaire.aideLocalisation" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1103,7 +985,6 @@
       }
     },
     "formulaire.aucunePosition" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1120,7 +1001,6 @@
       }
     },
     "formulaire.rechercheEnCours" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1137,7 +1017,6 @@
       }
     },
     "formulaire.section.classement" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1154,7 +1033,6 @@
       }
     },
     "formulaire.section.demande" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1171,7 +1049,6 @@
       }
     },
     "formulaire.section.localisation" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1188,7 +1065,6 @@
       }
     },
     "formulaire.titre.modifier" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1205,7 +1081,6 @@
       }
     },
     "formulaire.titre.nouveau" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1222,7 +1097,6 @@
       }
     },
     "formulaire.utiliserPosition" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1238,11 +1112,7 @@
         }
       }
     },
-    "Informations" : {
-
-    },
     "inscription.bouton" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1259,7 +1129,6 @@
       }
     },
     "inscription.section.compte" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1276,7 +1145,6 @@
       }
     },
     "inscription.section.identite" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1293,7 +1161,6 @@
       }
     },
     "inscription.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1310,7 +1177,6 @@
       }
     },
     "langue.anglais" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1327,7 +1193,6 @@
       }
     },
     "langue.francais" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1344,7 +1209,6 @@
       }
     },
     "liste.aucunResultat.message" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1361,7 +1225,6 @@
       }
     },
     "liste.aucunResultat.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1378,7 +1241,6 @@
       }
     },
     "liste.positionGPS" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1395,7 +1257,6 @@
       }
     },
     "liste.priorite" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1412,7 +1273,6 @@
       }
     },
     "liste.vide.message" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1429,7 +1289,6 @@
       }
     },
     "liste.vide.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1479,11 +1338,7 @@
         }
       }
     },
-    "Mode nuit" : {
-
-    },
     "mode.carte" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1500,7 +1355,6 @@
       }
     },
     "mode.liste" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1516,14 +1370,7 @@
         }
       }
     },
-    "Modifier" : {
-
-    },
-    "Modifier le ticket" : {
-
-    },
     "motDePasse.actuel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1540,7 +1387,6 @@
       }
     },
     "motDePasse.confirmation" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1557,7 +1403,6 @@
       }
     },
     "motDePasse.nouveau" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1573,14 +1418,7 @@
         }
       }
     },
-    "Nouveau ticket" : {
-
-    },
-    "Nouvelle demande" : {
-
-    },
     "onglet.accueil" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1597,7 +1435,6 @@
       }
     },
     "onglet.demandes" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1614,7 +1451,6 @@
       }
     },
     "onglet.parametres" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1630,14 +1466,7 @@
         }
       }
     },
-    "Par statut" : {
-
-    },
-    "Paramètres" : {
-
-    },
     "parametres.deconnexion" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1654,7 +1483,6 @@
       }
     },
     "parametres.deconnexion.message" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1671,7 +1499,6 @@
       }
     },
     "parametres.deconnexion.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1688,7 +1515,6 @@
       }
     },
     "parametres.langue" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1705,7 +1531,6 @@
       }
     },
     "parametres.modeSombre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1722,7 +1547,6 @@
       }
     },
     "parametres.reinitialiser" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1739,7 +1563,6 @@
       }
     },
     "parametres.reinitialiser.confirmer" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1756,7 +1579,6 @@
       }
     },
     "parametres.reinitialiser.message" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1773,7 +1595,6 @@
       }
     },
     "parametres.reinitialiser.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1790,7 +1611,6 @@
       }
     },
     "parametres.section.apparence" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1807,7 +1627,6 @@
       }
     },
     "parametres.section.compte" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1824,7 +1643,6 @@
       }
     },
     "parametres.section.donnees" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1841,7 +1659,6 @@
       }
     },
     "parametres.section.langue" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1858,7 +1675,6 @@
       }
     },
     "parametres.section.profil" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1874,11 +1690,7 @@
         }
       }
     },
-    "Priorité" : {
-
-    },
     "priorite.basse" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1895,7 +1707,6 @@
       }
     },
     "priorite.critique" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1912,7 +1723,6 @@
       }
     },
     "priorite.haute" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1929,7 +1739,6 @@
       }
     },
     "priorite.moyenne" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1946,7 +1755,6 @@
       }
     },
     "profil.aideCourriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1963,7 +1771,6 @@
       }
     },
     "profil.changerMotDePasse" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1980,7 +1787,6 @@
       }
     },
     "profil.enregistre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1997,7 +1803,6 @@
       }
     },
     "profil.section.informations" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2014,7 +1819,6 @@
       }
     },
     "profil.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2031,7 +1835,6 @@
       }
     },
     "recherche.invite" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2047,23 +1850,7 @@
         }
       }
     },
-    "Rechercher un ticket" : {
-
-    },
-    "Réinitialiser" : {
-
-    },
-    "Réinitialiser les données" : {
-
-    },
-    "Réinitialiser les données ?" : {
-
-    },
-    "Statut" : {
-
-    },
     "statut.enCours" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2080,7 +1867,6 @@
       }
     },
     "statut.enCours.pluriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2097,7 +1883,6 @@
       }
     },
     "statut.ferme" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2114,7 +1899,6 @@
       }
     },
     "statut.ferme.pluriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2131,7 +1915,6 @@
       }
     },
     "statut.nouveau" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2148,7 +1931,6 @@
       }
     },
     "statut.nouveau.pluriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2165,7 +1947,6 @@
       }
     },
     "statut.resolu" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2182,7 +1963,6 @@
       }
     },
     "statut.resolu.pluriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2198,38 +1978,7 @@
         }
       }
     },
-    "Supprimer" : {
-
-    },
-    "Supprimer le ticket" : {
-
-    },
-    "Tableau de bord" : {
-
-    },
-    "Ticket" : {
-
-    },
-    "Ticket introuvable" : {
-
-    },
-    "Tickets" : {
-
-    },
-    "Titre" : {
-
-    },
-    "Total des tickets" : {
-
-    },
-    "Tous" : {
-
-    },
-    "Tous les tickets seront remplacés par les données de démonstration." : {
-
-    },
     "tri.plusAncien" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2246,7 +1995,6 @@
       }
     },
     "tri.plusRecent" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2263,7 +2011,6 @@
       }
     },
     "tri.prioriteCroissante" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2280,7 +2027,6 @@
       }
     },
     "tri.prioriteDecroissante" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -2295,15 +2041,6 @@
           }
         }
       }
-    },
-    "Trier par" : {
-
-    },
-    "Voir les tickets" : {
-
-    },
-    "Voulez-vous vraiment supprimer ce ticket ?" : {
-
     }
   },
   "version" : "1.0"

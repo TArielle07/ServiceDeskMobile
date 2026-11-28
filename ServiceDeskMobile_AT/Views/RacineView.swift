@@ -9,40 +9,22 @@ import SwiftUI
 
 struct RacineView: View {
 
-    let ticketsViewModel: TicketsViewModel
-    let preferencesViewModel: PreferencesViewModel
+    let authViewModel: AuthViewModel
 
-    // 0 = Accueil, 1 = Tickets, 2 = Paramètres
-    @State private var ongletSelectionne = 0
+    // Session active : seulement l'IDENTIFIANT de l'utilisateur (jamais le mot de passe)
+    @AppStorage(Cle.utilisateurConnecteID) private var utilisateurConnecteID = ""
 
     var body: some View {
-
-        TabView(selection: $ongletSelectionne) {
-
-            AccueilView(viewModel: ticketsViewModel, ongletSelectionne: $ongletSelectionne)
-                .tabItem {
-                    Label("Accueil", systemImage: "house")
-                }
-                .tag(0)
-
-            ListeTicketsView(viewModel: ticketsViewModel)
-                .tabItem {
-                    Label("Tickets", systemImage: "list.bullet")
-                }
-                .tag(1)
-
-            ParametresView(preferences: preferencesViewModel, ticketsViewModel: ticketsViewModel)
-                .tabItem {
-                    Label("Paramètres", systemImage: "gearshape")
-                }
-                .tag(2)
+        // Il ne suffit pas que l'identifiant soit non vide : le compte doit exister
+        if let utilisateur = authViewModel.utilisateur(avecId: utilisateurConnecteID) {
+            OngletsView(utilisateur: utilisateur, authViewModel: authViewModel)
+        } else {
+            ConnexionView(authViewModel: authViewModel)
         }
     }
 }
 
 #Preview {
-    RacineView(
-        ticketsViewModel: TicketsViewModel(),
-        preferencesViewModel: PreferencesViewModel()
-    )
+    RacineView(authViewModel: AuthViewModel())
 }
+                   

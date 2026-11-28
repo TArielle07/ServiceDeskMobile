@@ -4,6 +4,9 @@
 //
 //  Created by Arielle Talabert on 19.10.2026.
 //
+//  Même vue de détail depuis la Liste et depuis la Carte.
+//
+
 import SwiftUI
 
 struct DetailTicketView: View {
@@ -22,71 +25,106 @@ struct DetailTicketView: View {
         if let ticket = viewModel.ticket(avecId: ticketId) {
 
             List {
-                Section{
+                Section {
                     Text(ticket.titre)
                         .font(.title2)
                         .bold()
 
-                    Text(ticket.description.isEmpty ? "Aucune description" : ticket.description)
-                        .foregroundStyle(.secondary)
+                    if ticket.description.isEmpty {
+                        Text("detail.aucuneDescription")
+                            .foregroundStyle(.secondary)
+                    } else {
+                        Text(ticket.description)
+                            .foregroundStyle(.secondary)
+                    }
                 } header: {
-                    Text("Ticket")
+                    Text("detail.section.demande")
                 }
 
                 Section {
-                    LabeledContent("Catégorie", value: ticket.categorie.libelle)
-                    LabeledContent("Priorité", value: ticket.priorite.libelle)
-                    LabeledContent("Statut", value: ticket.statut.libelle)
-                    LabeledContent(
-                        "Créé le",
-                        value: ticket.dateCreation.formatted(date: .long, time: .shortened)
-                    )
+                    LabeledContent("champ.categorie") {
+                        Text(ticket.categorie.titre)
+                    }
+                    LabeledContent("champ.priorite") {
+                        Text(ticket.priorite.titre)
+                    }
+                    LabeledContent("champ.statut") {
+                        Text(ticket.statut.titre)
+                            .foregroundStyle(ticket.statut.couleur)
+                    }
+                    LabeledContent("detail.creeLe") {
+                        Text(
+                            ticket.dateCreation,
+                            format: .dateTime.day().month().year().hour().minute()
+                        )
+                    }
                 } header: {
-                    Text("Informations")
+                    Text("detail.section.informations")
                 }
 
-                Section{
+                // V2 : localisation (coordonnées et/ou emplacement descriptif)
+                Section {
+                    if let latitude = ticket.latitude, let longitude = ticket.longitude {
+                        LabeledContent("champ.latitude") {
+                            Text(latitude, format: .number.precision(.fractionLength(5)))
+                        }
+                        LabeledContent("champ.longitude") {
+                            Text(longitude, format: .number.precision(.fractionLength(5)))
+                        }
+                    }
+
+                    if !ticket.emplacementDescriptif.isEmpty {
+                        LabeledContent("detail.emplacement", value: ticket.emplacementDescriptif)
+                    }
+                } header: {
+                    Text("formulaire.section.localisation")
+                }
+
+                Section {
                     Button {
                         afficherModification = true
                     } label: {
-                        Label("Modifier", systemImage: "pencil")
+                        Label("bouton.modifier", systemImage: "pencil")
                     }
 
                     Button(role: .destructive) {
                         afficherSuppression = true
                     } label: {
-                        Label("Supprimer", systemImage: "trash")
+                        Label("bouton.supprimer", systemImage: "trash")
                     }
                 } header: {
-                    Text("Actions")
+                    Text("detail.section.actions")
                 }
             }
-            .navigationTitle("Détail")
+            .navigationTitle("detail.titre")
             .navigationBarTitleDisplayMode(.inline)
             .sheet(isPresented: $afficherModification) {
-                FormulaireTicketView(ticket: ticket) { ticketModifie in
+                FormulaireTicketView(
+                    proprietaireId: viewModel.utilisateurId,
+                    ticket: ticket
+                ) { ticketModifie in
                     viewModel.modifier(ticketModifie)
                 }
             }
-            .alert("Supprimer le ticket", isPresented: $afficherSuppression) {
-                Button("Annuler", role: .cancel) { }
+            .alert("alerte.supprimer.titre", isPresented: $afficherSuppression) {
+                Button("bouton.annuler", role: .cancel) { }
 
-                Button("Supprimer", role: .destructive) {
+                Button("bouton.supprimer", role: .destructive) {
                     viewModel.supprimer(ticket)
-                    dismiss()   // retour à la liste
+                    dismiss()   // retour à la liste (ou à la carte)
                 }
             } message: {
-                Text("Voulez-vous vraiment supprimer ce ticket ?")
+                Text("alerte.supprimer.message")
             }
 
         } else {
-            ContentUnavailableView("Ticket introuvable", systemImage: "exclamationmark.triangle")
+            ContentUnavailableView("detail.introuvable", systemImage: "exclamationmark.triangle")
         }
     }
 }
 
 #Preview {
-    let viewModel = TicketsViewModel()
+    let viewModel = TicketsViewModel(utilisateurId: UUID())
 
     NavigationStack {
         DetailTicketView(
@@ -95,3 +133,4 @@ struct DetailTicketView: View {
         )
     }
 }
+              
