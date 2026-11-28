@@ -6,19 +6,10 @@
 //
 import Foundation
 
-enum OptionTri: String, CaseIterable, Identifiable{
+// Les critères de tri de la liste.
+// V2 : le texte affiché (traduit) est maintenant dans Views/Ticket+Affichage.swift.
+enum OptionTri: String, CaseIterable, Identifiable {
     case plusRecent, plusAncien, prioriteCroissante, prioriteDecroissante
-    
-    var id: String{
-        rawValue
-    }
-    
-    var titre: String{
-        switch self{
-        case .plusRecent: return "Plus Recent"
-        case .plusAncien: return "Plus Ancien"
-        case .prioriteCroissante: return "prioriteCroissante"
-        case .prioriteDecroissante: return "prioriteDecroissante"
-        }
-    }
+
+    var id: String { rawValue }
 }
