@@ -19,9 +19,9 @@ struct AccueilView: View {
 
     @State private var afficherAjout = false
 
-    private let colonnes = [
+    /*private let colonnes = [
         GridItem(.adaptive(minimum: 140), spacing: 16)
-    ]
+    ]*/
 
     var body: some View {
         NavigationStack {
@@ -48,9 +48,9 @@ struct AccueilView: View {
                         .font(.title2)
                         .bold()
 
-                    LazyVGrid(columns: colonnes, spacing: 16) {
-                        ForEach(StatutTicket.allCases) { statut in
-                            carteStatut(statut)
+                    VStack{
+                        ForEach(StatutTicket.allCases){ statut in
+                            bandeStatut(statut)
                         }
                     }
 
@@ -81,19 +81,26 @@ struct AccueilView: View {
         }
     }
 
-    private func carteStatut(_ statut: StatutTicket) -> some View {
-        VStack(spacing: 8) {
-            Text(viewModel.nombre(pour: statut), format: .number)
-                .font(.largeTitle)
-                .bold()
-
+    private func bandeStatut(_ statut: StatutTicket) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: statut.icone)
+                .font(.title2)
+                .foregroundStyle(statut.couleur)
+                .frame(width: 32)
+            
             Text(statut.titrePluriel)
-                .foregroundStyle(.secondary)
+                .font(.headline)
+            
+            Spacer()
+            
+            Text(viewModel.nombre(pour: statut), format: .number)
+                .font(.title)
+                .bold()
         }
         .padding()
         .frame(maxWidth: .infinity)
-        .background(statut.couleur.opacity(0.20))
-        .clipShape(RoundedRectangle(cornerRadius: 16))
+        .background(statut.couleur.opacity(0.15))
+        .clipShape(RoundedRectangle(cornerRadius: 14))
     }
 
     private var boutonNouvelleDemande: some View {
