@@ -10,22 +10,9 @@
 		000000000000000000000120 /* ServiceDeskMobile_AT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServiceDeskMobile_AT.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A542702B30BDEBC9008816AA /* Exceptions for "ServiceDeskMobile_AT" folder in "ServiceDeskMobile_AT" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				"ServiceDeskMobile-AT-Info.plist",
-			);
-			target = 000000000000000100000000 /* ServiceDeskMobile_AT */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		000000000000000000000010 /* ServiceDeskMobile_AT */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				A542702B30BDEBC9008816AA /* Exceptions for "ServiceDeskMobile_AT" folder in "ServiceDeskMobile_AT" target */,
-			);
 			path = ServiceDeskMobile_AT;
 			sourceTree = "<group>";
 		};

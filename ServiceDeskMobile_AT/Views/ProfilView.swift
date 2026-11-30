@@ -11,81 +11,74 @@
 import SwiftUI
 
 struct ProfilView: View {
-
+    
     let utilisateur: Utilisateur
     let authViewModel: AuthViewModel
-
+    
+    @State private var afficherModification = false
+    @State private var afficherMotDepasse = false
+    
     // Copies modifiables, comme ModifierContactView du prof
     @State private var prenom: String
     @State private var nom: String
-
-    @State private var messageErreur: String?
-    @State private var afficherEnregistre = false
-    @State private var afficherMotDePasse = false
-
+    
+    //@State private var messageErreur: String?
+    private var compte: Utilisateur {
+        authViewModel.utilisateur(avecId: utilisateur.id.uuidString) ?? utilisateur
+    }
+    
     init(utilisateur: Utilisateur, authViewModel: AuthViewModel) {
         self.utilisateur = utilisateur
         self.authViewModel = authViewModel
         _prenom = State(initialValue: utilisateur.prenom)
         _nom = State(initialValue: utilisateur.nom)
     }
-
+    
     var body: some View {
         Form {
             Section {
-                TextField("champ.prenom", text: $prenom)
-                TextField("champ.nom", text: $nom)
-                LabeledContent("champ.courriel", value: utilisateur.courriel)
-            } header: {
+                LabeledContent("champ.prenom", value: compte.prenom)
+                LabeledContent("champ.nom", value: compte.nom)
+                LabeledContent("champ.courriel", value: compte.courriel)
+            }
+            header: {
                 Text("profil.section.informations")
-            } footer: {
-                if let messageErreur {
-                    Text(LocalizedStringKey(messageErreur))
-                        .foregroundStyle(.red)
-                } else {
-                    Text("profil.aideCourriel")
-                }
             }
-
-            Section {
-                Button("bouton.enregistrer") {
-                    enregistrer()
-                }
-            }
-
-            Section {
-                Button {
-                    afficherMotDePasse = true
+            
+            Section{
+                Button{
+                    afficherModification = true
                 } label: {
-                    Label("profil.changerMotDePasse", systemImage: "key")
+                    Label("profil.modifier", systemImage: "pencil")
+                }
+                
+                Button{
+                    afficherMotDepasse = true
+                } label: {
+                    Label("profil.changerMotDepasse", systemImage: "key")
                 }
             }
+            header: {
+                Text("detail.section.actions")
+            }
+            
+            
         }
         .navigationTitle("profil.titre")
-        .sheet(isPresented: $afficherMotDePasse) {
-            ChangerMotDePasseView(utilisateurId: utilisateur.id, authViewModel: authViewModel)
+        .sheet(isPresented: $afficherModification) {
+            ModifierProfilView(utilisateur: utilisateur, authViewModel: authViewModel)
         }
-        .alert("profil.enregistre", isPresented: $afficherEnregistre) {
-            Button("bouton.ok") { }
+        .sheet(isPresented: $afficherMotDepasse) {
+            ChangerMotDePasseView(utilisateurId: compte.id, authViewModel: authViewModel)
         }
+        
     }
-
-    private func enregistrer() {
-        if let erreur = authViewModel.erreurProfil(prenom: prenom, nom: nom) {
-            messageErreur = erreur
-            return
-        }
-        authViewModel.modifierProfil(id: utilisateur.id, prenom: prenom, nom: nom)
-        messageErreur = nil
-        afficherEnregistre = true
-    }
+    
+    
 }
 
-#Preview {
-    NavigationStack {
-        ProfilView(
-            utilisateur: Utilisateur.exemple,
-            authViewModel: AuthViewModel()
-        )
+#Preview{
+    NavigationStack{
+        ProfilView(utilisateur: Utilisateur.exemple, authViewModel: AuthViewModel() )
     }
 }

@@ -194,6 +194,7 @@
       }
     },
     "bouton.ok" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1755,6 +1756,7 @@
       }
     },
     "profil.aideCourriel" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1787,6 +1789,7 @@
       }
     },
     "profil.enregistre" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1819,6 +1822,7 @@
       }
     },
     "profil.titre" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
