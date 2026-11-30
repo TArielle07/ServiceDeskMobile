@@ -95,12 +95,12 @@ struct ParametresView: View {
                 Button("parametres.reinitialiser.confirmer", role: .destructive) {
                     ticketsViewModel.reinitialiser()
                 }
-                Button("bouton.annuler", role: .cancel) { }
+                Button("bouton.annuler", role: .cancel) { }.tint(.red)
             } message: {
                 Text("parametres.reinitialiser.message")
             }
             .alert("parametres.deconnexion.titre", isPresented: $afficherDeconnexion) {
-                Button("bouton.annuler", role: .cancel) { }
+                Button("bouton.annuler", role: .cancel) { }.tint(.red)
                 Button("parametres.deconnexion", role: .destructive) {
                     utilisateurConnecteID = ""   // session supprimée, données conservées
                 }

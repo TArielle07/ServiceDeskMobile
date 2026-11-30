@@ -546,6 +546,9 @@
         }
       }
     },
+    "Changer le mot de passe" : {
+
+    },
     "connexion.bienvenue" : {
       "localizations" : {
         "en" : {
@@ -1371,6 +1374,9 @@
         }
       }
     },
+    "Modifier le profil" : {
+
+    },
     "motDePasse.actuel" : {
       "localizations" : {
         "en" : {
@@ -1756,7 +1762,6 @@
       }
     },
     "profil.aideCourriel" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -1805,6 +1810,9 @@
         }
       }
     },
+    "profil.modifier" : {
+
+    },
     "profil.section.informations" : {
       "localizations" : {
         "en" : {
@@ -1822,7 +1830,6 @@
       }
     },
     "profil.titre" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {

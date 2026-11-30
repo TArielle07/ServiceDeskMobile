@@ -131,7 +131,7 @@ struct FormulaireTicketView: View {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("bouton.annuler") {
                         dismiss()
-                    }
+                    }.tint(.red)
                 }
 
                 ToolbarItem(placement: .confirmationAction) {

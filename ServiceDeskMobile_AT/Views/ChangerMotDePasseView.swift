@@ -44,6 +44,7 @@ struct ChangerMotDePasseView: View {
                     Button("bouton.annuler") {
                         dismiss()
                     }
+                    .tint(.red)
                 }
 
                 ToolbarItem(placement: .confirmationAction) {

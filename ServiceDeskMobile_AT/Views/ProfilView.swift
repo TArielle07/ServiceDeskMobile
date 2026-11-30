@@ -49,13 +49,13 @@ struct ProfilView: View {
                 Button{
                     afficherModification = true
                 } label: {
-                    Label("profil.modifier", systemImage: "pencil")
+                    Label("Modifier le profil", systemImage: "pencil")
                 }
                 
                 Button{
                     afficherMotDepasse = true
                 } label: {
-                    Label("profil.changerMotDepasse", systemImage: "key")
+                    Label("Changer le mot de passe", systemImage: "key")
                 }
             }
             header: {

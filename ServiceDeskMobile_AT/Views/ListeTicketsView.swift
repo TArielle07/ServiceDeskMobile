@@ -55,7 +55,7 @@ struct ListeTicketsView: View {
             .alert("alerte.supprimer.titre", isPresented: $afficherConfirmationSuppression) {
                 Button("bouton.annuler", role: .cancel) {
                     ticketASupprimer = nil
-                }
+                }.tint(.red)
                 Button("bouton.supprimer", role: .destructive) {
                     supprimerTicketChoisi()
                 }
