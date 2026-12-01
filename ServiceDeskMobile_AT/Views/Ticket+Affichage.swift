@@ -15,6 +15,17 @@ import MapKit
 
 // LocalizedStringKey : SwiftUI cherche la traduction dans Localizable.xcstrings.
 
+// Palette « Pivoine » : couleurs de l'app définies une seule fois
+extension Color {
+    static let fondRose  = Color(red: 0.99, green: 0.94, blue: 0.96)  // #FCEFF4
+    static let pivoine   = Color(red: 0.76, green: 0.09, blue: 0.36)  // #C2185B
+    static let grenat    = Color(red: 0.37, green: 0.07, blue: 0.14)  // #5E1224
+    static let corail    = Color(red: 1.00, green: 0.54, blue: 0.50)  // #FF8A80
+    static let or        = Color(red: 0.95, green: 0.76, blue: 0.31)  // #F2C14E
+    static let turquoise = Color(red: 0.30, green: 0.71, blue: 0.67)  // #4DB6AC
+    static let lavande   = Color(red: 0.69, green: 0.64, blue: 0.77)  // #B0A3C4
+}
+
 extension StatutTicket {
     var titre: LocalizedStringKey {
         switch self {
@@ -36,10 +47,10 @@ extension StatutTicket {
 
     var couleur: Color {
         switch self {
-        case .nouveau: return .teal
-        case .enCours: return .orange
-        case .resolu: return .green
-        case .ferme: return .red
+        case .nouveau: return .corail
+        case .enCours: return .or
+        case .resolu: return .turquoise
+        case .ferme: return .lavande
         }
     }
 

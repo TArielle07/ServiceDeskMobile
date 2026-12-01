@@ -6,7 +6,6 @@
 //
 //  Tableau de bord de l'utilisateur connecté.
 
-
 import SwiftUI
 
 struct AccueilView: View {
@@ -18,10 +17,7 @@ struct AccueilView: View {
     @Binding var ongletSelectionne: Int
 
     @State private var afficherAjout = false
-
-    /*private let colonnes = [
-        GridItem(.adaptive(minimum: 140), spacing: 16)
-    ]*/
+    @AppStorage(Cle.modeSombre) private var modeSombre = false
 
     var body: some View {
         NavigationStack {
@@ -40,7 +36,7 @@ struct AccueilView: View {
                     }
                     .padding()
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(.gray.opacity(0.12))
+                    .background(.background)
                     .clipShape(RoundedRectangle(cornerRadius: 16))
 
                     // Par statut
@@ -48,8 +44,8 @@ struct AccueilView: View {
                         .font(.title2)
                         .bold()
 
-                    VStack{
-                        ForEach(StatutTicket.allCases){ statut in
+                    VStack(spacing: 12) {
+                        ForEach(StatutTicket.allCases) { statut in
                             bandeStatut(statut)
                         }
                     }
@@ -72,6 +68,7 @@ struct AccueilView: View {
                 }
                 .padding()
             }
+            .background(modeSombre ? Color.clear : Color.fondRose)
             .navigationTitle("accueil.titre")
             .sheet(isPresented: $afficherAjout) {
                 FormulaireTicketView(proprietaireId: viewModel.utilisateurId) { ticket in
@@ -81,18 +78,19 @@ struct AccueilView: View {
         }
     }
 
+    /// Une bande pleine largeur : icône + nom à gauche, nombre à droite
     private func bandeStatut(_ statut: StatutTicket) -> some View {
         HStack(spacing: 12) {
             Image(systemName: statut.icone)
                 .font(.title2)
                 .foregroundStyle(statut.couleur)
                 .frame(width: 32)
-            
+
             Text(statut.titrePluriel)
                 .font(.headline)
-            
+
             Spacer()
-            
+
             Text(viewModel.nombre(pour: statut), format: .number)
                 .font(.title)
                 .bold()
@@ -111,7 +109,7 @@ struct AccueilView: View {
                 .frame(maxWidth: .infinity)
         }
         .buttonStyle(.borderedProminent)
-        .tint(.teal)
+        .tint(.pivoine)
     }
 
     private var boutonVoirDemandes: some View {
@@ -121,8 +119,8 @@ struct AccueilView: View {
             Label("accueil.voirDemandes", systemImage: "list.bullet")
                 .frame(maxWidth: .infinity)
         }
-        .buttonStyle(.bordered)
-        .tint(.blue)
+        .buttonStyle(.borderedProminent)
+        .tint(.grenat)
     }
 }
 
@@ -144,5 +142,4 @@ struct AccueilView: View {
     .environment(\.locale, Locale(identifier: "en"))
 }
 
-
-                    
+       
